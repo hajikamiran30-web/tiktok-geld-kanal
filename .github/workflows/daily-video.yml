@@ -1,0 +1,45 @@
+name: GeldKlar daily video production
+on:
+  schedule:
+    - cron: '0 7 * * *'
+    - cron: '0 16 * * *'
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: Video slot
+        required: true
+        type: choice
+        options: [morning, evening]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install free system tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg espeak-ng
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+      - name: Render video
+        env:
+          SLOT_INPUT: ${{ inputs.slot }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [ -n "$SLOT_INPUT" ]; then SLOT="$SLOT_INPUT"; \
+          elif [ "$SCHEDULE" = "0 7 * * *" ]; then SLOT=morning; \
+          else SLOT=evening; fi
+          python scripts/generate.py --slot "$SLOT"
+      - name: Upload review artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: geldklar-video-${{ github.run_id }}
+          path: output/*
+          retention-days: 7
