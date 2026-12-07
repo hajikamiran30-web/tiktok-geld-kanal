@@ -14,8 +14,8 @@
     },
     "foreshadowing": [
       "S02: Gravierter Schriftzug auf dem Uhrendeckel: 'FÜR DEN MOMENT'",
-      "S03: Großvater-Nahaufnahme: Daumen ruht auf einem verborgenen Knopf am Uhrendeckel",
-      "S04: Auf dem Dachbodenfoto mit Opa fehlt die Uhr an seiner Weste – sie hing nie dort, sie lag bereit"
+      "S03: Daumen ruht auf einem verborgenen Knopf am Uhrendeckel",
+      "S04: Auf dem Foto mit Opa fehlt die Uhr an seiner Weste – sie hing nie dort, sie lag bereit"
     ]
   },
   "scenes": [
@@ -28,7 +28,7 @@
       "lighting_preset": "cool_night",
       "visual_elements": [
         "Voxel-Taschenuhr schwebt im Zentrum, Gold-Gehäuse, aufklappbarer Deckel",
-        "Zeiger rotieren hörbar und sichtbar gegen den Uhrzeigersinn",
+        "Zeiger rotieren sichtbar gegen den Uhrzeigersinn",
         "Feiner goldener Partikelstrom wirbelt um die Uhr",
         "Staubpartikel schweben im Gegenlicht"
       ],
@@ -42,7 +42,7 @@
       "camera_angle": "over_shoulder",
       "lighting_preset": "warm_indoor",
       "visual_elements": [
-        "Voxel-Junge kniet vor einer geöffneten Voxel-Kiste, Dachboden-Setting mit schrägen Balken",
+        "Voxel-Junge kniet vor einer geöffneten Voxel-Kiste, Dachboden mit schrägen Balken",
         "Comic-Hefte als flache Voxel-Stapel neben der Kiste",
         "Uhrendeckel im Nahbereich, Gravur 'FÜR DEN MOMENT' gerade noch lesbar",
         "Staublicht durch die Dachfenster-Schlitze"
@@ -59,7 +59,7 @@
       "visual_elements": [
         "Voxel-Junge sitzt am Küchentisch, Voxel-Glas kippt in Ultra-Nahaufnahme",
         "Daumen auf dem verborgenen Knopf am Uhrendeckel",
-        "Beim Knopfdruck: Zeiger springen zehn Sekunden zurück, Glas setzt zurück auf die Tischkante",
+        "Beim Knopfdruck springen die Zeiger zehn Sekunden zurück, das Glas setzt zurück auf die Tischkante",
         "Warmer Punktlicht-Schein der Küchenlampe"
       ],
       "sfx_cue": "glass_slip_short_then_tick_back_rewind"
@@ -71,16 +71,15 @@
       "narration_text": "Zehn Sekunden zurück. Jedes Mal. Jonas probiert es aus, immer wieder, und es funktioniert.",
       "camera_angle": "montage_grid",
       "lighting_preset": "warm_indoor",
-      "visualfallthrough_note": "",
       "visual_elements": [
-        "Drei-Panel-Montage: Feder fällt zurück nach oben / gekippte Vase richtet sich / verlorene Würfel landen wieder auf dem Tisch",
-        "Rückblenden-Filter: leichtes Vignette und wärmere Farbstimmung",
-        "Kleines gerahmtes Foto im Hintergrund: Jonas und Opa – ohne Uhr auf Opas Weste"
+        "Drei-Panel-Montage: Feder fällt zurück nach oben, gekippte Vase richtet sich, verlorene Würfel landen wieder auf dem Tisch",
+        "Rückblenden-Filter: leichte Vignette und wärmere Farbstimmung",
+        "Kleines gerahmtes Foto im Hintergrund: Jonas und Opa, ohne Uhr auf Opas Weste"
       ],
       "sfx_cue": "triple_rewind_ticks_rising"
     },
     {
-      "scene Rückid": "S05",
+      "scene_id": "S05",
       "act": "buildup_foreshadowing",
       "duration_sec": 10,
       "narration_text": "Doch dann, auf dem Weg zur Bushaltestelle, sieht Jonas den alten Herrn Kramer nicht rechtzeitig.",
@@ -89,7 +88,7 @@
       "visual_elements": [
         "Voxel-Junge läuft in weitem Tracking-Shot eine Voxel-Straße entlang, Uhr fest in der Hand",
         "Alter Herr mit Gehstock betritt unvermittelt den Weg",
-        "Langes dramatisches Abendlicht, Schatten werfen hart auf den Asphalt",
+        "Langes dramatisches Abendlicht, harte Schatten auf dem Asphalt",
         "Straßenlaternen flackern warm auf"
       ],
       "sfx_cue": "street_ambience_then_sharp_gasp"
@@ -100,28 +99,28 @@
       "duration_sec": 8,
       "narration_text": "Jonas kann nicht mehr bremsen. Der Zusammenstoß ist unvermeidlich.",
       "camera_angle": "dutch_close_up",
-      "camera_note": "Leichte Dutch-Angle-Kamera, Tempo steigern",
+      "camera_note": "Leichte Dutch-Angle-Kippung, Tempo über Frame-Zoom steigern",
       "lighting_preset": "sunset_dramatic",
       "visual_elements": [
         "Voxel-Junge rutscht auf Asphalt, Dutch-Angle-Kippung",
         "Gehstock des alten Herrn fliegt seitlich weg",
         "Split-Screen-Moment: linke Hälfte Jonas, rechte Hälfte der alte Herr",
-        "Hartes Seitenlicht, Bewegungsunschärfe-Andeutung über Partikelstreifen"
+        "Hartes Seitenlicht, Partikelstreifen als Bewegungsunschärfe-Andeutung"
       ],
       "sfx_cue": "screech_then_impact_muffled"
     },
-      {
+    {
       "scene_id": "S07",
       "act": "climax",
-      "durations_sec": 8,
-      "narration_text": "Aber erinnert dich – zehn Sekunden sind mehr, als du denkst.",
+      "duration_sec": 8,
+      "narration_text": "Aber zehn Sekunden – sie sind mehr, als man denkt.",
       "camera_angle": "close_up",
       "lighting_preset": "sunset_dramatic",
       "visual_elements": [
         "Extreme Nahaufnahme des Uhrendeckels: Daumen auf dem Knopf",
-        "Zeiger der Uhr rotieren gegen den Uhrzeigersinn, goldenes Nachziehen",
-        "Die Welt um die Uhr herum friert ein: Laternen, Partikel, Staub"
-        "Zeit-Frier-Flash: kurzer Weißblitz"
+        "Zeiger rotieren gegen den Uhrzeigersinn, goldenes Nachziehen",
+        "Die Welt um die Uhr friert ein: Laternen, Partikel, Staub",
+        "Kurzer Weißblitz als Zeit-Frier-Moment"
       ],
       "sfx_cue": "deep_whoosh_then_time_freeze_hum"
     },
@@ -133,25 +132,25 @@
       "camera_angle": "wide_reverse_pull",
       "lighting_preset": "sunset_dramatic",
       "visual_elements": [
-        "Weite Rückwärts-Panorama: Straße, Herr Kramer, Gehstock fliegt rückwärts zurück in die Hand",
+        "Weite Rückwärts-Fahrt: Herr Kramer, der Gehstock fliegt rückwärts zurück in die Hand",
         "Jonas läuft rückwärts, in Sicherheit",
-        "Alle Partikel und Lichter kehren in Ausgangsposition zurück",
-        "Rückwärts-Lauf: Farbwerte kippen kurz ins Kalt-Weiche"
+        "Alle Partikel und Lichter kehren in die Ausgangsposition zurück",
+        "Farbwerte kippen kurz ins Kalt-Weiche"
       ],
       "sfx_cue": "reverse_rumble_then_calm_afterglow"
     },
     {
       "scene_id": "S09",
       "act": "twist_resolution",
-      "duration_scene": 8,
-      "narration_text": "Rückblende: Großvater sitzt am Küchentisch, setzt die Uhr und legt sie in Jonas’ Handflächen.",
+      "duration_sec": 8,
+      "narration_text": "Rückblende: Großvater sitzt am Küchentisch, setzt die Uhr und legt sie in Jonas' Handflächen.",
       "camera_angle": "flashback_grid",
       "lighting_preset": "golden_glow",
       "visual_elements": [
         "Rückblende-Vignette, wärmeres Farbschema",
-        "Voxel-Großvater am Küchentisch, setzt die Uhr mit ruhiger Geste",
-        "Legt die Uhr in die Handflächen des jungen Jonas",
-        "Weicher Glow-Shader an den Kanten des Bildes"
+        "Voxel-Großvater am Küchentisch setzt die Uhr mit ruhiger Geste",
+        "Er legt die Uhr in die Handflächen des jungen Jonas",
+        "Weicher Glow-Shader an den Bildkanten"
       ],
       "sfx_cue": "soft_nostalgic_hum_then_gentle_ticking"
     },
@@ -159,12 +158,11 @@
       "scene_id": "S10",
       "act": "twist_resolution",
       "duration_sec": 9,
-      "nengagement_note": "",
       "narration_text": "Sie ist für genau einen Moment da. Und diesmal erkennt Jonas, dass er ihn längst kennt.",
       "camera_angle": "close_up",
       "lighting_preset": "golden_glow",
       "visual_elements": [
-        "Nahaufnahme: Jonas’ Hand schließt sich um die Uhr",
+        "Nahaufnahme: Jonas' Hand schließt sich um die Uhr",
         "Herr Kramer nickt ihm im Hintergrund dankbar zu",
         "Goldener Partikelregen setzt langsam ein",
         "Schriftzug 'FÜR DEN MOMENT' erscheint als sanftes Overlay am unteren Bildrand"
